@@ -1,0 +1,288 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Ana Torres",
+      "correo": "ana.torres@email.com",
+      "contraseña": "ana123"
+    },
+    {
+      "id": 2,
+      "nombre": "Luis Pérez",
+      "correo": "luis.perez@email.com",
+      "contraseña": "luis456"
+    },
+    {
+      "id": 3,
+      "nombre": "María Gómez",
+      "correo": "maria.gomez@email.com",
+      "contraseña": "maria789"
+    },
+    {
+      "id": 4,
+      "nombre": "Carlos Ruiz",
+      "correo": "carlos.ruiz@email.com",
+      "contraseña": "carlos321"
+    },
+    {
+      "id": 5,
+      "nombre": "Elena Díaz",
+      "correo": "elena.diaz@email.com",
+      "contraseña": "elena654"
+    },
+    {
+      "id": 6,
+      "nombre": "Pedro López",
+      "correo": "pedro.lopez@email.com",
+      "contraseña": "pedro987"
+    },
+    {
+      "id": 7,
+      "nombre": "Lucía Sánchez",
+      "correo": "lucia.sanchez@email.com",
+      "contraseña": "lucia111"
+    },
+    {
+      "id": 8,
+      "nombre": "Jorge Ramírez",
+      "correo": "jorge.ramirez@email.com",
+      "contraseña": "jorge222"
+    },
+    {
+      "id": 9,
+      "nombre": "Sofía Herrera",
+      "correo": "sofia.herrera@email.com",
+      "contraseña": "sofia333"
+    },
+    {
+      "id": 10,
+      "nombre": "Miguel Castro",
+      "correo": "miguel.castro@email.com",
+      "contraseña": "miguel444"
+    }
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Laptop",
+      "descripcion": "Portátil 15 pulgadas",
+      "precio": 1200,
+      "cantidad": 10
+    },
+    {
+      "id": 2,
+      "nombre": "Mouse",
+      "descripcion": "Mouse inalámbrico",
+      "precio": 25,
+      "cantidad": 50
+    },
+    {
+      "id": 3,
+      "nombre": "Teclado",
+      "descripcion": "Teclado mecánico",
+      "precio": 80,
+      "cantidad": 30
+    },
+    {
+      "id": 4,
+      "nombre": "Monitor",
+      "descripcion": "Monitor 24 pulgadas",
+      "precio": 200,
+      "cantidad": 15
+    },
+    {
+      "id": 5,
+      "nombre": "Impresora",
+      "descripcion": "Impresora multifunción",
+      "precio": 150,
+      "cantidad": 8
+    },
+    {
+      "id": 6,
+      "nombre": "Tablet",
+      "descripcion": "Tablet 10 pulgadas",
+      "precio": 300,
+      "cantidad": 12
+    },
+    {
+      "id": 7,
+      "nombre": "Auriculares",
+      "descripcion": "Auriculares bluetooth",
+      "precio": 60,
+      "cantidad": 25
+    },
+    {
+      "id": 8,
+      "nombre": "Webcam",
+      "descripcion": "Webcam HD",
+      "precio": 40,
+      "cantidad": 20
+    },
+    {
+      "id": 9,
+      "nombre": "Disco Duro",
+      "descripcion": "Disco duro externo 1TB",
+      "precio": 90,
+      "cantidad": 18
+    },
+    {
+      "id": 10,
+      "nombre": "Memoria USB",
+      "descripcion": "USB 64GB",
+      "precio": 15,
+      "cantidad": 60
+    },
+    {
+      "id": 11,
+      "nombre": "Silla",
+      "descripcion": "Silla ergonómica",
+      "precio": 180,
+      "cantidad": 7
+    },
+    {
+      "id": 12,
+      "nombre": "Router",
+      "descripcion": "Router WiFi",
+      "precio": 70,
+      "cantidad": 14
+    },
+    {
+      "id": 13,
+      "nombre": "Proyector",
+      "descripcion": "Proyector portátil",
+      "precio": 250,
+      "cantidad": 5
+    },
+    {
+      "id": 14,
+      "nombre": "Altavoces",
+      "descripcion": "Altavoces estéreo",
+      "precio": 55,
+      "cantidad": 22
+    },
+    {
+      "id": 15,
+      "nombre": "Smartphone",
+      "descripcion": "Teléfono inteligente",
+      "precio": 500,
+      "cantidad": 16
+    },
+    {
+      "id": 16,
+      "nombre": "Cámara",
+      "descripcion": "Cámara digital",
+      "precio": 350,
+      "cantidad": 6
+    },
+    {
+      "id": 17,
+      "nombre": "Cargador",
+      "descripcion": "Cargador universal",
+      "precio": 20,
+      "cantidad": 40
+    },
+    {
+      "id": 18,
+      "nombre": "Smartwatch",
+      "descripcion": "Reloj inteligente",
+      "precio": 120,
+      "cantidad": 13
+    },
+    {
+      "id": 19,
+      "nombre": "Microfono",
+      "descripcion": "Micrófono USB",
+      "precio": 45,
+      "cantidad": 19
+    },
+    {
+      "id": 20,
+      "nombre": "Lámpara LED",
+      "descripcion": "Lámpara de escritorio",
+      "precio": 30,
+      "cantidad": 27
+    }
+  ],
+  "clientes": [
+    {
+      "id": 1,
+      "nombre": "Juan Martínez",
+      "telefono": "3001234567",
+      "direccion": "Calle 10 #12-34",
+      "barrio": "Centro",
+      "ciudad": "Bogotá"
+    },
+    {
+      "id": 2,
+      "nombre": "Laura Torres",
+      "telefono": "3012345678",
+      "direccion": "Carrera 15 #45-67",
+      "barrio": "Chapinero",
+      "ciudad": "Bogotá"
+    },
+    {
+      "id": 3,
+      "nombre": "Andrés Gómez",
+      "telefono": "3023456789",
+      "direccion": "Calle 22 #33-44",
+      "barrio": "Laureles",
+      "ciudad": "Medellín"
+    },
+    {
+      "id": 4,
+      "nombre": "Paula Díaz",
+      "telefono": "3034567890",
+      "direccion": "Carrera 8 #76-54",
+      "barrio": "El Poblado",
+      "ciudad": "Medellín"
+    },
+    {
+      "id": 5,
+      "nombre": "Camilo Ruiz",
+      "telefono": "3045678901",
+      "direccion": "Calle 50 #20-10",
+      "barrio": "San Fernando",
+      "ciudad": "Cali"
+    },
+    {
+      "id": 6,
+      "nombre": "Natalia López",
+      "telefono": "3056789012",
+      "direccion": "Carrera 12 #34-56",
+      "barrio": "Granada",
+      "ciudad": "Cali"
+    },
+    {
+      "id": 7,
+      "nombre": "Santiago Herrera",
+      "telefono": "3067890123",
+      "direccion": "Calle 80 #10-20",
+      "barrio": "Usaquén",
+      "ciudad": "Bogotá"
+    },
+    {
+      "id": 8,
+      "nombre": "Valentina Castro",
+      "telefono": "3078901234",
+      "direccion": "Carrera 7 #65-43",
+      "barrio": "Teusaquillo",
+      "ciudad": "Bogotá"
+    },
+    {
+      "id": 9,
+      "nombre": "Felipe Ramírez",
+      "telefono": "3089012345",
+      "direccion": "Calle 60 #15-30",
+      "barrio": "El Prado",
+      "ciudad": "Barranquilla"
+    },
+    {
+      "id": 10,
+      "nombre": "Mariana Sánchez",
+      "telefono": "3090123456",
+      "direccion": "Carrera 21 #40-22",
+      "barrio": "Alameda",
+      "ciudad": "Cali"
+    }
+  ]
+}
